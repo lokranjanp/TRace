@@ -4,3 +4,5 @@
 
 1. [Feasibility, signal inventory and open-source comparison](docs/feasibility.md) — evidence for the first-generation motorcycle, protocol boundaries, discovery and sampling budget.
 2. [Hardware and procurement in India](docs/hardware.md) — connector crosswalk, adapter and host choices, prices, and the stationary acceptance procedure.
+3. [System architecture and telemetry model](docs/design.md) — diagram, interfaces, technology decisions, proposed repository layout, schema and simulator.
+4. [Roadmap, risks and acceptance criteria](docs/roadmap.md) — deliverable gates from a hardware-free MVP to ride analysis and read-only MCP.
