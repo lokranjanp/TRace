@@ -1,0 +1,13 @@
+# Requested upper bounds. The scheduler also enforces one total request per second.
+stored_dtcs = true
+
+[rates_hz]
+rpm = 0.35
+speed = 0.25
+throttle = 0.10
+engine_load = 0.05
+manifold_pressure = 0.05
+coolant_temperature = 0.05
+intake_temperature = 0.05
+barometric_pressure = 0.05
+module_voltage = 0.05

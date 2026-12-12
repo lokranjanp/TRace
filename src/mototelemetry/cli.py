@@ -3,7 +3,9 @@
 import argparse
 import asyncio
 import json
+import sys
 
+from . import record_cli
 from .diagnostics import RPM, DiagnosticClient, InvalidReply
 from .simulation import PROFILES, SimulatedAdapter, SimulatedECU
 
@@ -44,7 +46,12 @@ async def simulate(profile: str, samples: int) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
+    if sys.argv[1:2] == ["record"]:
+        record_cli.main(sys.argv[2:])
+        return
+    parser = argparse.ArgumentParser(
+        description=__doc__, epilog="Use 'mototelemetry record --help' for session acquisition."
+    )
     parser.add_argument("--profile", choices=PROFILES, default="idle-v1")
     parser.add_argument("--samples", type=int, default=3)
     args = parser.parse_args()
